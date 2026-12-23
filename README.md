@@ -28,7 +28,6 @@
 - 7-ELEVEN 鮮食：https://www.7-11.com.tw/freshfoods/4_snacks/index.aspx
 - 衛生福利部國民健康署《每日飲食指南手冊》：https://www.hpa.gov.tw/Pages/EBook.aspx?nodeid=1208
 - 一餐門檻為本組設定的假設值，非官方建議。
-- 授權：未取得明確再利用授權，僅供課程分析，故儲存庫維持私人。
 
 ## 環境
 - Python 3.11 以上。已測試：3.12.3（Linux）、3.15.2（macOS，歐宥宜）。
