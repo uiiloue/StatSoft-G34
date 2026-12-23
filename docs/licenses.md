@@ -12,6 +12,7 @@
 |---|---|---|
 | src/analyze_meals.py | Gemini 初稿，尹佳琳檢查與使用 |
 | analysis/analysis_and_plots.R | 盧以芹請 AI 協助產生 | 
+
 | src/check.py、src/sensitivity.py、app.py、tests/ | Claude 撰寫，經組員使用 | 
 | 報告、簡報、網頁、docs/ | 本組（含 AI 協助草稿） | 
 | 圖表（results/、G34/assets/） | 由本組資料以 R、Python 產生 | 
