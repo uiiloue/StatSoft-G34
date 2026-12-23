@@ -10,7 +10,7 @@
 ## 2. 本組程式與文件
 | 項目 | 作者 | 
 |---|---|---|
-| src/analyze_meals.py | Gemini 初稿，尹家琳檢查與使用 |
+| src/analyze_meals.py | Gemini 初稿，尹佳琳檢查與使用 |
 | analysis/analysis_and_plots.R | 盧以芹請 AI 協助產生 | 
 | src/check.py、src/sensitivity.py、app.py、tests/ | Claude 撰寫，經組員使用 | 
 | 報告、簡報、網頁、docs/ | 本組（含 AI 協助草稿） | 
